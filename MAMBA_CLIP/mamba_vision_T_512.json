@@ -1,0 +1,1 @@
+{"embed_dim": 512, "vision_cfg": {"timm_model_name": "mamba_vision_T", "timm_model_pretrained": true, "timm_pool": "avg", "timm_proj": "", "image_size": 224}, "text_cfg": {"context_length": 77, "vocab_size": 49408, "width": 512, "heads": 8, "layers": 12}}

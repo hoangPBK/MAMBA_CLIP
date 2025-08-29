@@ -1,0 +1,44 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist-info/
+
+# Env
+.venv/
+venv/
+env/
+*.env
+
+# Build/Test
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Project artifacts
+# (root-level 'output' và cả các thư mục con tên giống)
+output/
+**/output/
+logs/
+**/logs/
+data/
+**/data/
+checkpoints/
+**/checkpoints/
+*.pt
+*.pth
